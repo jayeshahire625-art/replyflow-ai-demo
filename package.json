@@ -1,0 +1,17 @@
+{
+  "name": "replyflow-ai-production-demo",
+  "private": true,
+  "version": "2.0.0",
+  "description": "Production-ready monorepo for ReplyFlow AI (Demo Version - No API).",
+  "workspaces": [
+    "apps/web",
+    "apps/api"
+  ],
+  "scripts": {
+    "dev:web": "npm --workspace web run dev",
+    "dev:api": "npm --workspace api run dev",
+    "build": "npm --workspace api run build && npm --workspace web run build",
+    "start": "npm --workspace api run start",
+    "lint": "npm --workspace web run lint"
+  }
+}
